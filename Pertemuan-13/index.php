@@ -173,7 +173,7 @@ unset($_SESSION["status_validasi"]);
 
 // P6
 $nim = "2524030902";
-$namaMahasiswa = "Cantika Putih";
+$namaMahasiswa = "nur alizah";
 $programStudi = "SI";
 $tahunAkademik = "2026/2027";
 $semester = 4;
